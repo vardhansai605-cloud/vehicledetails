@@ -1,0 +1,14 @@
+Example .gitignore content
+# Node.js dependencies
+node_modules/
+
+# Environment variables (Crucial for backend security)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Build outputs (for frontend)
+web/dist/
+web/build/
